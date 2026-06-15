@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Huellitas - Cuidado Profesional</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Clínica Veterinaria Patitas Felices. Ofrecemos consulta general, cirugías y peluquería para tus mascotas con atención profesional 24/7.">
+    <meta name="keywords" content="veterinaria, clinica veterinaria, mascotas, perros, gatos, peluqueria canina, cirugia veterinaria">
+    <!-- Bootstrap 5.3.0 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6.0 CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- MENÚ FIJO SUPERIOR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">🐾 Patitas Felices</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Clientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN INICIO (BANNER) -->
+    <header id="inicio" class="hero-section">
+        <div class="hero-banner" style="background-image: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee');">
+            <div class="container text-center text-white d-flex flex-column justify-content-center align-items-center h-100">
+                <h1 class="display-3 fw-bold mb-3 animate-fade-in">¡El Cuidado Que Tu Mascota Merece! ❤️🐶</h1>
+                <p class="lead mb-4 max-width-600">Ofrecemos servicios veterinarios integrales con la máxima dedicación, tecnología avanzada y un equipo humano altamente calificado.</p>
+                <a href="#contacto" class="btn btn-secondary btn-lg px-5 py-3 shadow border-0 text-white rounded-pill text-uppercase fw-bold transition-all">Reserva una Cita Especializada</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN SERVICIOS -->
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="text-center text-primary fw-bold mb-5">Nuestros Servicios Profesionales</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card custom-hover">
+                        <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" class="card-img-top object-fit-cover" height="220" alt="Consulta General">
+                        <div class="card-body text-center position-relative pt-4">
+                            <div class="icon-shape bg-secondary text-white rounded-circle shadow position-absolute top-0 start-50 translate-middle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                <i class="fa-solid fa-stethoscopes fa-lg"></i>
+                            </div>
+                            <h3 class="card-title h5 fw-bold mt-3 text-primary">Consulta General</h3>
+                            <p class="card-text text-muted">Evaluaciones médicas preventivas, planes de vacunación personalizados y diagnóstico temprano para mantener la salud de tu compañero.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card custom-hover">
+                        <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" class="card-img-top object-fit-cover" height="220" alt="Cirugías">
+                        <div class="card-body text-center position-relative pt-4">
+                            <div class="icon-shape bg-secondary text-white rounded-circle shadow position-absolute top-0 start-50 translate-middle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                <i class="fa-solid fa-kit-medical fa-lg"></i>
+                            </div>
+                            <h3 class="card-title h5 fw-bold mt-3 text-primary">Cirugías</h3>
+                            <p class="card-text text-muted">Quirófano moderno totalmente equipado para procedimientos programados y de emergencia con monitoreo multiparámetro constante.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card custom-hover">
+                        <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" class="card-img-top object-fit-cover" height="220" alt="Peluquería">
+                        <div class="card-body text-center position-relative pt-4">
+                            <div class="icon-shape bg-secondary text-white rounded-circle shadow position-absolute top-0 start-50 translate-middle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                <i class="fa-solid fa-scissors fa-lg"></i>
+                            </div>
+                            <h3 class="card-title h5 fw-bold mt-3 text-primary">Peluquería</h3>
+                            <p class="card-text text-muted">Estética canina y felina profesional, baños medicados, corte de uñas e higiene profunda adaptada a las necesidades de cada raza.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN EQUIPO -->
+    <section id="equipo" class="py-5">
+        <div class="container py-4">
+            <h2 class="text-center text-primary fw-bold mb-5">Especialistas Médicos</h2>
+            <div class="row g-4 justify-content-center">
+                <!-- Perfil 1 -->
+                <div class="col-md-4 text-center">
+                    <div class="team-member p-3">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" class="rounded-circle img-thumbnail shadow-sm mb-3 object-fit-cover" width="180" height="180" alt="Dra. Ana López">
+                        <h3 class="h5 fw-bold text-primary mb-1">Dra. Ana López</h3>
+                        <p class="text-secondary fw-bold mb-2">Medicina Felina e Interna</p>
+                        <p class="text-muted small px-3">Especialista en el comportamiento y patologías médicas complejas de los felinos domésticos con 8 años de experiencia clínica.</p>
+                    </div>
+                </div>
+                <!-- Perfil 2 -->
+                <div class="col-md-4 text-center">
+                    <div class="team-member p-3">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" class="rounded-circle img-thumbnail shadow-sm mb-3 object-fit-cover" width="180" height="180" alt="Dr. Carlos Méndez">
+                        <h3 class="h5 fw-bold text-primary mb-1">Dr. Carlos Méndez</h3>
+                        <p class="text-secondary fw-bold mb-2">Cirujano Ortopedista</p>
+                        <p class="text-muted small px-3">Experto en cirugías de alta complejidad, traumatología y correcciones óseas correctivas en animales de todas las tallas.</p>
+                    </div>
+                </div>
+                <!-- Perfil 3 -->
+                <div class="col-md-4 text-center">
+                    <div class="team-member p-3">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle img-thumbnail shadow-sm mb-3 object-fit-cover" width="180" height="180" alt="Dra. Laura Gómez">
+                        <h3 class="h5 fw-bold text-primary mb-1">Dra. Laura Gómez</h3>
+                        <p class="text-secondary fw-bold mb-2">Dermatóloga Veterinaria</p>
+                        <p class="text-muted small px-3">Dedicada al diagnóstico y tratamiento avanzado de alergias, problemas inmunológicos y afecciones de la piel y pelaje.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN LO QUE DICEN NUESTROS CLIENTES (CARRUSEL MÚLTIPLE) -->
+    <section id="testimonios" class="py-5 bg-light position-relative overflow-hidden">
+        <div class="container py-4">
+            <h2 class="text-center text-primary fw-bold mb-5">Lo Que Dicen Nuestros Clientes</h2>
+            
+            <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner px-md-5">
+                    
+                    <!-- VISTA 1 (Cards 1-4) -->
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/women/1.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">María Martínez</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"¡Excelente atención! Salvaron a mi perrito de una fuerte infección. Muy profesionales y cariñosos con los animales. 🐶✨"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/men/2.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Juan Almonte</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"La peluquería es de otro planeta. Mi mascota quedó impecable y sin estrés. ¡Totalmente recomendados! 🐱✂️"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/women/3.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Laura Rosario</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                                    <p class="card-text small text-muted">"Llevar a mis gatitos con la Dra. Ana es una paz mental increíble. Sabe tratarlos con una paciencia única. 🐾❤️"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/men/4.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Pedro Santana</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"Instalaciones muy limpias y modernas. La cirugía de mi perro salió perfecta gracias al Dr. Carlos. 🙏🐕"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VISTA 2 (Cards 5-8) -->
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/women/5.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Carmen Díaz</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"Me encanta que atiendan emergencias reales con rapidez. Muy empáticos en los momentos difíciles. ⭐🏥"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/men/6.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Ricardo Gómez</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"El tratamiento dermatológico de la Dra. Laura curó la alergia crónica de mi bulldog. ¡Eternamente agradecido! 🐾💎"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Ana Reyes</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                                    <p class="card-text small text-muted">"Los mejores precios de la zona combinados con una calidad humana inigualable. No cambio esta clínica por nada. 💕🥇"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/men/8.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Luis Vargas</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"El sistema de citas por la web agiliza todo el proceso. Entras directo a consulta sin esperas prolongadas. 💻🏃‍♂️"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VISTA 3 (Cards 9-10) -->
+                    <div class="carousel-item">
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/women/9.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Sofía Castro</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"Excelente manejo de vacunas y desparasitación. Te envían recordatorios automáticamente. Muy organizado todo. 🐕📅"</p>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card testimonial-card border-rainbow h-100 shadow-sm p-3 text-center">
+                                    <img src="https://randomuser.me/api/portraits/men/10.jpg" class="rounded-circle mx-auto mb-3 img-heartbeat" width="80" height="80" alt="Cliente">
+                                    <h4 class="h6 fw-bold text-primary mb-1">Carlos Tejeda</h4>
+                                    <div class="text-warning mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    <p class="card-text small text-muted">"Tienen alimentos especializados y farmacia interna. Consigues todo lo necesario en un solo lugar. 🏬🐱"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CONTROLES FUERA DEL CARD GROUP (ZONA LATERAL CON DISTANCIA SEGURA) -->
+                <button class="carousel-control-prev custom-carousel-btn shadow" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="prev">
+                    <i class="fa-solid fa-chevron-left text-primary"></i>
+                </button>
+                <button class="carousel-control-next custom-carousel-btn shadow" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="next">
+                    <i class="fa-solid fa-chevron-right text-primary"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="py-5">
+        <div class="container py-4">
+            <h2 class="text-center text-primary fw-bold mb-5">Comunícate Con Nosotros</h2>
+            <div class="row g-5 align-items-stretch">
+                <!-- Información Directa de Contacto -->
+                <div class="col-lg-5">
+                    <div class="card contact-info-card h-100 border-0 bg-primary text-white p-4 shadow d-flex flex-column justify-content-center custom-hover">
+                        <div class="text-center mb-4">
+                            <i class="fa-solid fa-headset fa-3x text-secondary"></i>
+                        </div>
+                        <h3 class="h4 text-center fw-bold mb-3 text-white">Atención Inmediata</h3>
+                        <p class="text-center text-light mb-4">Llámanos directamente o escríbenos vía WhatsApp para agendar tu consulta de emergencia o rutina.</p>
+                        <div class="text-center mb-4">
+                            <span class="small d-block text-uppercase text-secondary tracking-wide fw-bold">Línea Telefónica Directa</span>
+                            <a href="tel:8095551234" class="display-6 fw-bold text-white text-decoration-none d-block my-2 hover-scale">(809) 555-1234</a>
+                        </div>
+                        <div class="text-center">
+                            <a href="https://wa.me/18095551234?text=Hola,%20deseo%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" class="btn btn-secondary btn-lg px-4 py-3 text-white rounded-pill border-0 shadow-sm w-100 fw-bold d-flex align-items-center justify-content-center gap-2 transition-all">
+                                <i class="fa-brands fa-whatsapp fa-xl"></i> Chatear por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Formulario Electrónico -->
+                <div class="col-lg-7">
+                    <div class="card border-0 p-4 p-md-5 shadow h-100 bg-white">
+                        <h3 class="h4 text-primary fw-bold mb-4">Envíanos un Mensaje Directo</h3>
+                        <form id="formContacto" class="needs-validation" novalidate>
+                            <div class="mb-3">
+                                <label for="inputName" class="form-label text-muted small fw-bold">Nombre Completo</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-regular fa-user"></i></span>
+                                    <input type="text" class="form-style form-control bg-light border-start-0" id="inputName" required placeholder="Ej. Mabel Miliano">
+                                    <div class="invalid-feedback">Por favor, escribe tu nombre completo.</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label text-muted small fw-bold">Correo Electrónico</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-regular fa-envelope"></i></span>
+                                    <input type="email" class="form-style form-control bg-light border-start-0" id="inputEmail" required placeholder="ejemplo@correo.com">
+                                    <div class="invalid-feedback">Ingresa una dirección de correo válida.</div>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="inputMessage" class="form-label text-muted small fw-bold">Mensaje o Caso Clínico</label>
+                                <textarea class="form-style form-control bg-light" id="inputMessage" rows="4" required placeholder="Describe brevemente el motivo de tu consulta..."></textarea>
+                                <div class="invalid-feedback">Por favor, introduce tu mensaje descriptivo.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100 py-3 shadow border-0 font-weight-bold text-uppercase transition-all">Enviar Formulario de Contacto</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VENTANA MODAL: CONFIRMACIÓN DE ENVÍO -->
+    <div class="modal fade" id="modalConfirmacion" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalConfirmacionLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-secondary text-white border-0">
+                    <h5 class="modal-title fw-bold" id="modalConfirmacionLabel">🚀 ¡Simulacro de Envío Exitoso!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <div class="text-secondary mb-3"><i class="fa-solid fa-circle-check fa-4x animate-bounce"></i></div>
+                    <h4 class="text-primary fw-bold mb-2">¡Formulario Procesado Correctamente!</h4>
+                    <p class="text-muted mb-0">Hemos detectado el llamado o la apertura de tu cliente de mensajería electrónica local. Tu correo se encuentra listo en la bandeja de salida. ¡Pronto estaremos en contacto contigo! 🐾✨</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center">
+                    <button type="button" class="btn btn-primary px-4 py-2 rounded-pill shadow-sm" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-primary text-white pt-5 pb-4 border-top border-secondary border-3">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Redes Sociales -->
+                <div class="col-md-4 text-center text-md-start">
+                    <h4 class="h5 fw-bold mb-3 text-secondary text-uppercase tracking-wider">Conéctate Con Nosotros</h4>
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3 fs-4">
+                        <a href="https://facebook.com" target="_blank" class="text-white hover-secondary text-decoration-none transition-all"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="text-white hover-secondary text-decoration-none transition-all"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="text-white hover-secondary text-decoration-none transition-all"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="text-white hover-secondary text-decoration-none transition-all"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="text-white hover-secondary text-decoration-none transition-all"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Dirección Física -->
+                <div class="col-md-4 text-center text-md-start">
+                    <h4 class="h5 fw-bold mb-3 text-secondary text-uppercase tracking-wider">Nuestra Ubicación Principal</h4>
+                    <p class="small text-light mb-0"><i class="fa-solid fa-location-dot text-secondary me-2"></i> AV. CORDILLERA, Manoguayabo, Santo Domingo Oeste, República Dominicana.</p>
+                </div>
+                <!-- Horarios Operativos -->
+                <div class="col-md-4 text-center text-md-start">
+                    <h4 class="h5 fw-bold mb-3 text-secondary text-uppercase tracking-wider">Horarios de Atención</h4>
+                    <ul class="list-unstyled small text-light mb-0">
+                        <li class="mb-1"><i class="fa-regular fa-clock text-secondary me-2"></i> Lunes a Viernes: 8:00 AM - 7:00 PM</li>
+                        <li class="mb-1"><i class="fa-regular fa-clock text-secondary me-2"></i> Sábados: 9:00 AM - 4:00 PM</li>
+                        <li><i class="fa-solid fa-kit-medical text-secondary me-2"></i> Emergencias Médicas: 24 Horas / 7 Días</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-light opacity-25">
+            <div class="row">
+                <div class="col text-center">
+                    <p class="small text-muted mb-0">&copy; 2026 Clínica Veterinaria Huellitas. Todos los derechos reservados. Diseñado con estándares modernos de Accesibilidad, SEO y Optimización UI/UX.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.0 JavaScript Bundle con Popper CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="java.js"></script>
+</body>
+</html>
